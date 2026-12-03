@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+Sitemap: https://mdphotoart.pl/sitemap.xml
